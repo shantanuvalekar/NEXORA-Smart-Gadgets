@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXORA | Smart Gadgets</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+
+  <!-- Section numbers are the same in index.html, style.css and script.js -->
+
+  <!-- 1. TOP BAR: offers strip -->
+  <div class="topbar">
+    <span>🚚 Free Shipping on Orders Above ₹999</span>
+    <span>🏷 Use Code <b>NEXORA10</b> for 10% OFF</span>
+    <span>⏱ Limited Time Offer</span>
+  </div>
+
+  <!-- 2. NAVBAR: logo, links, search and buttons -->
+  <header class="navbar">
+    <h2 class="logo">NEX<span>ORA</span></h2>
+    <button id="menuBtn">☰</button>
+    <nav id="menu">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a>
+      <a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <input id="search" type="search" placeholder="Search products...">
+    <button class="icon-btn" id="wishBtn" title="Show wishlist">♡ <b id="wishCount">0</b></button>
+    <button class="icon-btn" id="themeBtn" title="Dark mode">🌙</button>
+    <button class="icon-btn" id="cartBtn" title="Open cart">🛒 <b id="cartCount">0</b></button>
+  </header>
+
+  <!-- 3. CAROUSEL: sliding banners -->
+  <section class="carousel" id="home">
+    <div class="track" id="track">
+      <div class="slide">
+        <div><small class="tag">NEW SEASON 2026</small><h1>Smart Gadgets for Everyday Life</h1><p>Headphones, smartwatches and accessories.</p><a href="#shop" class="btn">Shop Now →</a></div>
+        <img src="images/hero.jpg" alt="Smart Gadgets for Everyday Life">
+      </div>
+      <div class="slide purple">
+        <div><small class="tag">18% OFF</small><h1>Pulse Smartwatch</h1><p>Track your fitness in style.</p><a href="#shop" class="btn">Shop Now →</a></div>
+        <img src="images/p4.jpg" alt="Pulse Smartwatch">
+      </div>
+      <div class="slide dark">
+        <div><small class="tag">30% OFF</small><h1>BassBox Speaker</h1><p>Big sound for every party.</p><a href="#shop" class="btn">Shop Now →</a></div>
+        <img src="images/p2.jpg" alt="BassBox Speaker">
+      </div>
+    </div>
+    <button class="arrow" id="prev" aria-label="Previous slide">‹</button>
+    <button class="arrow" id="next" aria-label="Next slide">›</button>
+    <div id="dots"></div>
+  </section>
+
+  <!-- 4. SERVICES: cards are added by script.js -->
+  <section class="grid four" id="services"></section>
+
+  <!-- 5. CATEGORIES: cards are added by script.js -->
+  <section>
+    <h2>Shop by Category</h2>
+    <div class="grid four" id="categories"></div>
+  </section>
+
+  <!-- 6. PRODUCTS: filters on the left, products on the right -->
+  <section id="shop">
+    <h2>Featured Products</h2>
+    <div class="shop">
+      <aside>
+        <h3>Filter Products</h3>
+        <label>Category
+          <select id="category">
+            <option value="">All Categories</option>
+            <option>Audio</option><option>Wearables</option><option>Accessories</option>
+          </select>
+        </label>
+        <label>Max price: ₹<span id="priceText">20000</span>
+          <input type="range" id="price" min="500" max="20000" step="100" value="20000">
+        </label>
+        <label>Rating
+          <select id="rating">
+            <option value="0">All</option><option value="4.5">4.5 & above</option><option value="4.7">4.7 & above</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort">
+            <option value="">Popularity</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option>
+          </select>
+        </label>
+      </aside>
+      <div class="products" id="products"></div>
+    </div>
+  </section>
+
+  <!-- 7. OFFER BANNER -->
+  <section class="deal">
+    <img src="images/deal.jpg" alt="Gadgets on offer">
+    <div>
+      <small class="tag">WEEKEND DEAL</small>
+      <h2>Get 10% Off Your First Order</h2>
+      <p>Enter the code and enjoy savings on any category.</p>
+    </div>
+    <button class="btn light" id="copyBtn">Copy NEXORA10</button>
+  </section>
+
+  <!-- 8. ABOUT: image, text and numbers -->
+  <section class="about" id="about">
+    <img src="images/about.jpg" alt="NEXORA store">
+    <div>
+      <h2>About NEXORA</h2>
+      <p>NEXORA is your trusted destination for premium and affordable gadgets.</p>
+    </div>
+    <div class="stats">
+      <p><b>50,000+</b>Happy Customers</p><p><b>1,200+</b>Products</p>
+      <p><b>40+</b>Countries</p><p><b>98%</b>Satisfaction</p>
+    </div>
+  </section>
+
+  <!-- 9. WHY CHOOSE US: cards are added by script.js -->
+  <section class="why">
+    <h2>Why Choose Us?</h2>
+    <div class="grid four" id="why"></div>
+  </section>
+
+  <!-- 10. REVIEWS: cards are added by script.js -->
+  <section id="reviews">
+    <h2>What Customers Say</h2>
+    <div class="grid three" id="reviewList"></div>
+  </section>
+
+  <!-- 11. FAQ, NEWSLETTER AND CONTACT -->
+  <section class="grid three">
+    <div id="faq"><h2>FAQ</h2></div>
+    <form class="box blue">
+      <h3>Join Our Newsletter</h3>
+      <input type="email" placeholder="Enter your email address" required>
+      <button class="btn">Subscribe</button>
+    </form>
+    <form class="box" id="contact">
+      <h3>Contact Us</h3>
+      <input placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="btn">Send Message →</button>
+    </form>
+  </section>
+
+  <!-- 12. FOOTER -->
+  <footer>
+    <div class="grid four">
+      <div><h2 class="logo">NEX<span>ORA</span></h2><p>Smart gadgets for everyday life.</p></div>
+      <div><h4>Shop</h4><p>All Products<br>Audio<br>Wearables<br>Accessories</p></div>
+      <div><h4>Company</h4><p>About<br>Our Story<br>Careers</p></div>
+      <div><h4>Support</h4><p>Help Center<br>Returns<br>Warranty</p></div>
+    </div>
+    <p>© 2026 NEXORA. All rights reserved.</p>
+  </footer>
+
+  <!-- 13. CART: side panel -->
+  <div id="cart" class="drawer">
+    <button class="close">✕</button>
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <input id="coupon" placeholder="Coupon code">
+    <button class="btn" id="applyBtn">Apply</button>
+    <div id="bill"></div>
+    <button class="btn" id="checkout">Checkout</button>
+  </div>
+
+  <!-- 14. POPUPS: quick view, message and back to top -->
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status"></div>
+  <button id="topBtn" aria-label="Back to top">↑</button>
+
+  <script src="demo.js"></script>
+</body>
+</html>
